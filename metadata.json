@@ -1,0 +1,6 @@
+{
+  "name": "Awareness Bangladesh | সচেতন বাংলাদেশ",
+  "description": "A comprehensive social awareness and Bangladeshi legal education platform covering 20 social issues, statutory laws and punishments, prevention strategies, verified helplines, and authentic national statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

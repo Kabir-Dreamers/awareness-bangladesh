@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>সচেতন বাংলাদেশ | Awareness Bangladesh</title>
+    <script>
+      (function () {
+        var spaRoutes = [
+          '/problems',
+          '/laws',
+          '/prevention',
+          '/statistics',
+          '/support',
+          '/quiz',
+          '/campaigns',
+          '/about',
+          '/contact',
+          '/help-report',
+          '/report-status',
+          '/admin',
+        ];
+        var path = window.location.pathname || '/';
+        var matchIndex = -1;
+        for (var i = 0; i < spaRoutes.length; i++) {
+          var idx = path.indexOf(spaRoutes[i]);
+          if (idx !== -1 && (matchIndex === -1 || idx < matchIndex)) {
+            matchIndex = idx;
+          }
+        }
+        if (matchIndex !== -1) {
+          var base = path.slice(0, matchIndex) || '';
+          var route = path.slice(matchIndex);
+          if (!base.endsWith('/')) base += '/';
+          window.location.replace(
+            window.location.origin + base + '#' + route + window.location.search
+          );
+        } else {
+          var parts = path.split('/').filter(Boolean);
+          var fallbackBase = parts.length > 0 ? '/' + parts[0] + '/' : '/';
+          window.location.replace(window.location.origin + fallbackBase + '#/');
+        }
+      })();
+    </script>
+  </head>
+  <body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;color:#102A43;background:#F1F5F9;">
+    <p style="font-size:0.95rem;">Redirecting to Awareness Bangladesh...</p>
+  </body>
+</html>
